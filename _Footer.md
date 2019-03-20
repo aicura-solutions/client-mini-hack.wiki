@@ -1,0 +1,1 @@
+Aicura Open Source mini Hackathon
